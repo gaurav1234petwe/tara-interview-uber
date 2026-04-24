@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: tara-interview-uber
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: RETELL_API_KEY
+        sync: false
+      - key: RETELL_AGENT_ID
+        value: agent_2a001e1661f188b4c1966b7354
+      - key: NODE_VERSION
+        value: 20
